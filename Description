@@ -1,0 +1,5 @@
+A smart and automated gate control system designed to improve security, safety, and convenience in vehicle and pedestrian access management. The system uses RFID-based authentication to allow authorized vehicle and human entry, eliminating the need for manual gate operation.
+
+The gate mechanism is controlled using Arduino and servo motors, enabling smooth automatic opening and closing of gates after successful RFID verification. To enhance operational safety, the system integrates ultrasonic and IR sensors for real-time obstacle and collision detection. These sensors continuously monitor the gate path and instantly stop or prevent gate movement if any vehicle, person, or object is detected in the way.
+
+The project demonstrates the integration of embedded systems, automation, sensing technologies, and access control into a compact smart security solution. It can be implemented in residential communities, parking systems, industries, and restricted-access areas to provide efficient, contactless, and reliable entry management.
